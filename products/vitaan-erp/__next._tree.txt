@@ -1,0 +1,7 @@
+:HL["/Sync-Core-Site/_next/static/chunks/0hs0t0d8n9qm7.css","style"]
+:HL["/Sync-Core-Site/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Sync-Core-Site/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"vitaan-erp","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"products","h":262208,"c":"$Q2"}]]
+0:{"b":"1OUoZgLkRn-LBGKfvAWrJ","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

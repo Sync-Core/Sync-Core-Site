@@ -1,0 +1,6 @@
+<!-- The SyncCore mark used on synccore.in until Dec 2026, copied from the Header in the Sync-Core-Site build. Kept for reference. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <circle cx="16" cy="16" r="13" stroke="#4a8cff" stroke-width="2" fill="none"/>
+  <ellipse cx="16" cy="16" rx="7" ry="13" stroke="#4a8cff" stroke-width="1.5" fill="none"/>
+  <line x1="3" y1="16" x2="29" y2="16" stroke="#4a8cff" stroke-width="1.5"/>
+</svg>
