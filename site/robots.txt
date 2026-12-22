@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://synccore.in
+Sitemap: https://synccore.in/sitemap.xml
