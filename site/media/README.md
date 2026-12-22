@@ -1,7 +1,7 @@
 # Site media
 
-Demo videos for the site live here. Make them with `scripts/prepare-demo-video.sh` so they stay small and start playing quickly.
+Demo videos for the site live here. Make them with `scripts/prepare-demo-video.sh <video> <name>` so they stay small and start playing quickly.
 
-- `vitaan-erp-demo.mp4` and `vitaan-erp-demo-poster.jpg`: the VITAAN ERP demo on its product page. The page shows the video only when the MP4 is here at build time.
+- `vitaan-erp-demo-en.mp4` / `vitaan-erp-demo-ta.mp4` with their `-poster.jpg`: the VITAAN ERP demo in English and Tamil, shown on its product page with a language switch. A version shows only when its MP4 is here at build time.
 
-To show a YouTube video instead, change its entry in `src/data/media.ts` to `kind: "youtube"` with the link.
+Versions are listed in `src/data/media.ts`. To show a YouTube video instead, change the entry there to `kind: "youtube"` with the link.
