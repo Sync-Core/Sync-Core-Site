@@ -1,4 +1,4 @@
-:HL["/Sync-Core-Site/_next/static/chunks/1678vxm6w1izw.css","style"]
+:HL["/Sync-Core-Site/_next/static/chunks/1ssecbt9_xr8_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"rnjE2ZUmvh7CrsgPE5DTV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Ovh9_B8jH9P0mR6r_h-1P","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
