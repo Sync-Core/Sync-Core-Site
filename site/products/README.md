@@ -17,3 +17,13 @@ Where the current screens came from (Dec 2026):
 - cinelvora: the app run from the main branch. Only setup screens so far:
   story, image and video screens need real AI providers to show real output.
 - fullsnap-pro: the demo screenshots from the FullSnap Pro website.
+
+Product logos (`logo.svg` or `logo-128.png`, set by `logo` in
+`src/data/products.ts`) are copied unchanged from each product's own
+repository and shown in the home page hero:
+
+- cinelvora: `public/brand/cinelvora-icon.svg` in Sivamani-18/Cinelvora.
+- savitashi-printing-studio: `public/mark.svg` in
+  Sync-Core/Savitashi-Printing-Studio.
+- fullsnap-pro: `extension/icons/icon-128.png` in TigerDev-Studio/FullSnap-Pro.
+- vitaan-erp: uses the SyncCore mark itself, by choice.
