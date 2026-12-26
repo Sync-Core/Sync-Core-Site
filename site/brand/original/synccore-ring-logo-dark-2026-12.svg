@@ -1,0 +1,13 @@
+<!-- Text lockup: the wordmark uses the Inter typeface. Convert the text to outlines in a design tool before sending this file to a printer. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="48" viewBox="0 0 232 48" fill="none" role="img" aria-label="SyncCore">
+  <defs>
+    <linearGradient id="sc-g-dark" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F7CFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <path d="M36.12 17A14 14 0 0 1 17 36.12" stroke="url(#sc-g-dark)" stroke-width="5"/>
+  <path d="M11.88 31A14 14 0 0 1 31 11.88" stroke="url(#sc-g-dark)" stroke-width="5"/>
+  <path d="M24 17.5 30.5 24 24 30.5 17.5 24Z" fill="url(#sc-g-dark)"/>
+  <text x="52" y="32.5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="650" letter-spacing="-0.6" fill="#F5F7FF">Sync<tspan fill="url(#sc-g-dark)">Core</tspan></text>
+</svg>
